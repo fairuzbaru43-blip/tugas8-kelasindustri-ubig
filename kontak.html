@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak | Fairuz Hafiyuddin Ramadhani</title>
+    <link rel="stylesheet" href="k.css">
+    <link rel="icon" href="3.jpeg">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <main class="page-wrapper">
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <div class="nav-links">
+                <a class="nav-button" href="index.html">Profil</a>
+                <a class="nav-button" href="proyek.html">Proyek</a>
+                <a class="nav-button active" href="kontak.html" aria-current="page">Kontak</a>
+                <a class="nav-button" href="kalkulator.html">Kalkulator Nilai</a>
+            </div>
+            <div class="theme-button nav-theme-button">
+                <button id="btnToggleTema" type="button">Mode Terang</button>
+            </div>
+        </nav>
+
+        <section class="content-card contact-page">
+            <header class="page-heading">
+                <p class="eyebrow">Mari terhubung</p>
+                <h1>Hubungi Saya</h1>
+                <p class="page-intro">Punya pertanyaan atau ingin bekerja sama? Kirim pesan lewat form di bawah.</p>
+                <p class="contact-email">Email: fairuzbaru43@gmail.com</p>
+            </header>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-field">
+                    <label for="contactName">Nama</label>
+                    <input id="contactName" name="nama" type="text" placeholder="Nama lengkap" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                    <label for="contactEmail">Email</label>
+                    <input id="contactEmail" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
+                </div>
+                <div class="form-field message-field">
+                    <label for="contactMessage">Pesan</label>
+                    <textarea id="contactMessage" name="pesan" placeholder="Tulis pesanmu di sini" maxlength="300" required></textarea>
+                    <span class="character-count" id="characterCount" aria-live="polite">0/300 karakter</span>
+                </div>
+                <div class="form-actions">
+                    <button class="primary-button" type="submit">Kirim Pesan</button>
+                    <button class="text-button" type="reset">Kosongkan isian</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

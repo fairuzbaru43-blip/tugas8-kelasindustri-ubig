@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyek Saya | Fairuz Hafiyuddin Ramadhani</title>
+    <link rel="stylesheet" href="k.css">
+    <link rel="icon" href="3.jpeg">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <div class="nav-links">
+                <a class="nav-button" href="index.html">Profil</a>
+                <a class="nav-button active" href="proyek.html" aria-current="page">Proyek</a>
+                <a class="nav-button" href="kontak.html">Kontak</a>
+                <a class="nav-button" href="kalkulator.html">Kalkulator Nilai</a>
+            </div>
+            <div class="theme-button nav-theme-button">
+                <button id="btnToggleTema" type="button">Mode Terang</button>
+            </div>
+        </nav>
+
+        <section class="projects-page">
+            <header class="page-heading">
+                <p class="eyebrow">Portofolio</p>
+                <h1>Proyek Saya</h1>
+                <p class="page-intro">Kumpulan hasil belajar saya di Kelas Industri UBIG.</p>
+            </header>
+
+            <div class="project-filters" aria-label="Filter proyek">
+                <button class="filter-button active" type="button" data-filter="Semua"
+                    aria-pressed="true">Semua</button>
+                <button class="filter-button" type="button" data-filter="HTML" aria-pressed="false">HTML</button>
+                <button class="filter-button" type="button" data-filter="CSS" aria-pressed="false">CSS</button>
+                <button class="filter-button" type="button" data-filter="JavaScript"
+                    aria-pressed="false">JavaScript</button>
+            </div>
+
+            <p class="project-count" aria-live="polite">Memuat...</p>
+            <div class="project-grid" aria-live="polite">
+                <p class="data-status" role="status">Memuat...</p>
+            </div>
+
+            <section class="github-section" aria-labelledby="githubHeading">
+                <header class="page-heading">
+                    <p class="eyebrow">Aktivitas terbaru</p>
+                    <h2 id="githubHeading">Repositori GitHub</h2>
+                    <p class="page-intro">Enam repositori terakhir yang diperbarui.</p>
+                </header>
+                <div class="github-grid project-grid" aria-live="polite">
+                    <p class="data-status" role="status">Memuat...</p>
+                </div>
+            </section>
+        </section>
+    </main>
+</body>
+
+</html>

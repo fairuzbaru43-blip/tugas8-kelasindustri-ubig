@@ -1,0 +1,44 @@
+[
+    {
+        "nama": "Halaman Profil HTML",
+        "deskripsi": "Latihan membuat struktur halaman profil menggunakan HTML.",
+        "kategori": "HTML",
+        "gambar": "img/1.png",
+        "link": "index.html"
+    },
+    {
+        "nama": "Struktur Konten Portofolio",
+        "deskripsi": "Latihan membuat bagian navigasi dan konten portofolio.",
+        "kategori": "HTML",
+        "gambar": "img/2.png",
+        "link": "index.html"
+    },
+    {
+        "nama": "Tata Letak Profil CSS",
+        "deskripsi": "Latihan mengatur warna, kartu, dan tata letak dengan CSS.",
+        "kategori": "CSS",
+        "gambar": "img/3.png",
+        "link": "index.html"
+    },
+    {
+        "nama": "Desain Responsif CSS",
+        "deskripsi": "Latihan tampilan desktop dan mobile menggunakan media query.",
+        "kategori": "CSS",
+        "gambar": "img/4.png",
+        "link": "proyek.html"
+    },
+    {
+        "nama": "Kalkulator Nilai JavaScript",
+        "deskripsi": "Latihan menghitung rata-rata dan predikat nilai rapor.",
+        "kategori": "JavaScript",
+        "gambar": "img/1.png",
+        "link": "kalkulator.html"
+    },
+    {
+        "nama": "Filter dan Form Kontak",
+        "deskripsi": "Latihan filter proyek dan penghitungan karakter pesan.",
+        "kategori": "JavaScript",
+        "gambar": "img/2.png",
+        "link": "kontak.html"
+    }
+]

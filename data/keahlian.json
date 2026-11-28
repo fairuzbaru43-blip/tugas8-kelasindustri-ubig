@@ -1,0 +1,26 @@
+[
+    {
+        "nama": "HTML5 Semantic",
+        "level": "Dasar"
+    },
+    {
+        "nama": "CSS3 Flexbox",
+        "level": "Dasar"
+    },
+    {
+        "nama": "Responsive Design",
+        "level": "Dasar"
+    },
+    {
+        "nama": "Media Queries",
+        "level": "Dasar"
+    },
+    {
+        "nama": "JavaScript Dasar",
+        "level": "Pemula"
+    },
+    {
+        "nama": "Chrome DevTools",
+        "level": "Dasar"
+    }
+]

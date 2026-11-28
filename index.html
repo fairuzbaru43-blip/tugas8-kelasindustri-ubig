@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fairuz Hafiyuddin Ramadhani</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2? family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="k.css">
+    <link rel="icon" href="3.jpeg">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <main class="page-wrapper">
+
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <div class="nav-links">
+                <a class="nav-button active" href="index.html" aria-current="page">Profil</a>
+                <a class="nav-button" href="proyek.html">Proyek</a>
+                <a class="nav-button" href="kontak.html">Kontak</a>
+                <a class="nav-button" href="kalkulator.html">Kalkulator Nilai</a>
+            </div>
+        </nav>
+
+        <article class="profile-card">
+            
+            <header class="card-aside">
+
+                <div class="avatar-box">
+                    <img src="3.jpeg" alt="Foto Profil" class="avatar-box">
+                </div>
+
+                <div class="theme-button">
+                    <button id="btnToggleTema" type="button">
+                        Mode Terang
+                    </button>
+                </div>
+
+                <h1 class="student-name">
+                    Fairuz Hafiyuddin Ramadhani
+                </h1>
+
+                <p class="student-role">
+                    Junior Web Developer
+                </p>
+
+                <p class="student-school">
+                    SMKN Takeran - X RPL 1
+                </p>
+
+                <a href="mailto:fairuzbaru43@gmail.com" id="btnKontak" class="btn-contact">Kirim Pesan</a>
+
+            </header>
+
+            <section class="card-content">
+
+                <div class="bio-section">
+
+                    <h2 class="section-heading">
+                        Tentang Saya
+                    </h2>
+
+                    <p class="bio-text">
+                        Siswa kelas 10 Rekayasa Perangkat Lunak yang berfokus
+                        mendalami arsitektur Front-End modern, tata letak CSS
+                        Flexbox, serta prinsip Mobile-First Responsive Design
+                        standar industri.
+                    </p>
+
+                    <p class="bio-text">
+                        Kendala saat mengganti foto profile adalah adanya warna
+                        yang lebih dari border. Saya mengatasinya dengan
+                        menghapus tag warna background di CSS.
+                    </p>
+
+                </div>
+
+                <div class="skills-section">
+
+                    <h2 class="section-heading">
+                        Keahlian & Kompetensi
+                    </h2>
+
+                    <div class="skill-matrix">
+                        <p class="data-status" role="status">Memuat...</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </article>
+
+    </main>
+
+
+    <div class="modal" id="modalKontak">
+
+        <div class="modal-content">
+
+            <h2>Kirim Pesan</h2>
+
+            <p>
+                Kamu akan melanjutkan ke email untuk mengirim pesan.
+            </p>
+
+            <div class="modal-buttons">
+                <button id="btnLanjutkan" type="button">
+                    Lanjutkan
+                </button>
+
+                <button id="btnTutupModal" type="button">
+                    Batal
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html>

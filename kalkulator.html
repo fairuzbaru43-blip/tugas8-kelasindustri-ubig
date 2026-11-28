@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Nilai | Fairuz Hafiyuddin Ramadhani</title>
+    <link rel="stylesheet" href="k.css">
+    <link rel="icon" href="3.jpeg">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <main class="page-wrapper">
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <div class="nav-links">
+                <a class="nav-button" href="index.html">Profil</a>
+                <a class="nav-button" href="proyek.html">Proyek</a>
+                <a class="nav-button" href="kontak.html">Kontak</a>
+                <a class="nav-button active" href="kalkulator.html" aria-current="page">Kalkulator Nilai</a>
+            </div>
+            <div class="theme-button nav-theme-button">
+                <button id="btnToggleTema" type="button">Mode Terang</button>
+            </div>
+        </nav>
+
+        <section class="content-card calculator-page">
+            <header class="page-heading">
+                <p class="eyebrow">Alat belajar</p>
+                <h1>Kalkulator Nilai</h1>
+                <p class="page-intro">Masukkan empat nilai untuk menghitung rata-rata rapor.</p>
+            </header>
+
+            <form id="gradeForm" class="grade-form">
+                <div class="form-field">
+                    <label for="nilaiTugas">Nilai Tugas</label>
+                    <input id="nilaiTugas" name="tugas" type="number" min="0" max="100" step="any" placeholder="Contoh: 85" required>
+                </div>
+                <div class="form-field">
+                    <label for="nilaiHarian">Ulangan Harian</label>
+                    <input id="nilaiHarian" name="harian" type="number" min="0" max="100" step="any" placeholder="Contoh: 90" required>
+                </div>
+                <div class="form-field">
+                    <label for="nilaiPts">Nilai PTS</label>
+                    <input id="nilaiPts" name="pts" type="number" min="0" max="100" step="any" placeholder="Contoh: 80" required>
+                </div>
+                <div class="form-field">
+                    <label for="nilaiPas">Nilai PAS</label>
+                    <input id="nilaiPas" name="pas" type="number" min="0" max="100" step="any" placeholder="Contoh: 88" required>
+                </div>
+                <div class="form-actions">
+                    <button class="primary-button" type="submit">Hitung Nilai</button>
+                    <button class="text-button" type="reset">Reset</button>
+                </div>
+            </form>
+            <output class="grade-result" id="gradeResult" aria-live="polite" hidden></output>
+            <p class="grade-note">Predikat: A (90–100), B (80–89), C (70–79), dan D (di bawah 70).</p>
+        </section>
+    </main>
+</body>
+</html>
